@@ -41,9 +41,16 @@ and claims the book itself does not support.
 ### Editorial, not templated
 
 - Treat the novel as the centre of the experience. Establish a clear reading
-  order: title and premise, cover, story, then newsletter.
-- Use concise, thoughtful copy and generous space so visitors can pause and
-  read. Content should feel composed, not squeezed into a funnel.
+  order: book cover, Peter's story and a passage from the novel first; the
+  fuller précis, publication timing, and a quiet newsletter invitation later.
+- Let the cover carry the book title. Lead with the story rather than repeating
+  the title as a large headline or making a promise about what the book will do.
+- Keep headings sparse. Let the characters, story details, and the writing
+  itself carry the page instead of adding labels to every section.
+- Do not put a newsletter or other conversion button in the book introduction.
+  Make the book cover and its contents the reason to stay on the page.
+- Use generous space so visitors can pause and read. Content should feel
+  personal, not squeezed into a funnel.
 - Use a small number of purposeful sections rather than generic cards,
   dashboards, badges, or repeated calls to action.
 - Let book artwork and carefully chosen words carry the visual identity.
@@ -67,11 +74,12 @@ and claims the book itself does not support.
 
 ### Typography
 
-- Keep typography legible and consistent. Use the established sans-serif for
-  navigation and body copy, with the existing literary serif for prominent
-  editorial headings and selected story details.
-- Establish hierarchy through size, weight, measure, and whitespace rather
-  than introducing several typefaces or ornamental treatments.
+- Use DM Sans consistently for navigation, paragraphs, forms, and other
+  interface text and all headings, matching Richard's author site. Reserve
+  Fraunces for an occasional literary detail such as a passage from the novel.
+- Keep those type roles consistent across every page. Establish hierarchy
+  through size, weight, measure, and whitespace rather than adding typefaces
+  or ornamental treatments.
 - Keep paragraphs to comfortable line lengths and provide enough line-height
   for unhurried reading.
 

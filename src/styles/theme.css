@@ -7,10 +7,12 @@
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
   --color-border: var(--border);
-  --font-app: "DM Sans", sans-serif;
+  --font-app: var(--font-body);
 }
 
 :root {
+  --font-body: "DM Sans", sans-serif;
+  --font-editorial: "Fraunces", Georgia, serif;
   --background: #13222a;
   --foreground: #ede7da;
   --accent: #e8794f;
