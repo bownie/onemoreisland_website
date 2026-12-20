@@ -3,9 +3,10 @@ import { defineAstroPaperConfig } from "./src/types/config";
 export default defineAstroPaperConfig({
   site: {
     url: "https://onemoreislandbook.com/",
-    title: "One More Island - the new novel from Richard W. Bown coming in 2027",
-    shortTitle: "One More Island",
-    description: "Peter Watchett ran to Sandport to escape the life he built in London. When his estranged brother returns, Peter must face the truth and decide whether to start again.",
+    title: "The new book from Richard W. Bown. Coming '27",
+    shortTitle: "The new book from Richard W. Bown. Coming '27",
+    description:
+      "Peter Watchett returned to Sandport to escape a complicated life in London. When his estranged brother Zak comes back, the past won't stay buried.",
     author: "Richard Bown",
     profile: "https://hardbittensoftie.com",
     ogImage: "one-more-island-social-v3.jpg",
@@ -20,7 +21,7 @@ export default defineAstroPaperConfig({
     scheduledPostMargin: 15 * 60 * 1000,
   },
   features: {
-    lightAndDarkMode: true,
+    lightAndDarkMode: false,
     dynamicOgImage: true,
     showArchives: true,
     showBackButton: true,
@@ -31,10 +32,21 @@ export default defineAstroPaperConfig({
     search: "pagefind",
   },
   socials: [
-    { name: "bluesky",   url: "https://bsky.app/profile/bownie.bsky.social" },
-    { name: "linkedin",  url: "https://www.linkedin.com/in/richard-bown/" },
-    { name: "hardbitten", url: "https://hardbittensoftie.com", linkTitle: "Hard-Bitten Softie" },
-    { name: "substack",  url: "https://www.substack.com/@richardwbown" },
+    {
+      name: "bluesky",
+      url: "https://bsky.app/profile/bownie.bsky.social",
+      linkTitle: "Richard W. Bown on Bluesky",
+    },
+    {
+      name: "linkedin",
+      url: "https://www.linkedin.com/in/richard-bown/",
+      linkTitle: "Richard W. Bown on LinkedIn",
+    },
+    {
+      name: "goodreads",
+      url: "https://www.goodreads.com/author/show/59396333.Richard_W_Bown",
+      linkTitle: "Richard W. Bown on Goodreads",
+    },
   ],
   shareLinks: [
     { name: "whatsapp", url: "https://wa.me/?text=" },

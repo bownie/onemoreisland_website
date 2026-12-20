@@ -7,25 +7,12 @@
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
   --color-border: var(--border);
-  --font-app: var(--font-google-sans-code);
+  --font-app: var(--font-body);
 }
 
-/* Light theme values */
-:root,
-[data-theme="light"] {
-  --background: #fbf8f3;
-  --foreground: #1f2a33;
-  --accent: #da6b45;
-  --accent-foreground: #ffffff;
-  --muted: #f1ece2;
-  --muted-foreground: #55636d;
-  --border: #ddd5c6;
-  --sea: #2f6f7e;
-  --sea-soft: #dce9ea;
-}
-
-/* Dark theme values */
-[data-theme="dark"] {
+:root {
+  --font-body: "DM Sans", sans-serif;
+  --font-editorial: "Fraunces", Georgia, serif;
   --background: #13222a;
   --foreground: #ede7da;
   --accent: #e8794f;

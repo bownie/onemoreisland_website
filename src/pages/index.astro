@@ -11,70 +11,57 @@ const homePath = getRelativeLocaleUrl(locale, "");
 ---
 
 <Layout>
-  <Header showHomeLinks />
+  <Header />
   <main
     id="main-content"
     data-layout="index"
     data-home-path={homePath}
     class="app-layout island-home"
   >
-    <section class="island-hero" aria-labelledby="hero-title">
-      <img src="/contours.svg" alt="" class="island-contours" />
-      <div class="island-hero-grid">
-        <div>
-          <p class="island-eyebrow">From the author of Human Software</p>
-          <h1 id="hero-title">It's never too late to <em>start again.</em></h1>
-          <p class="island-subtitle">
-            Peter Watchett returned to Sandport to escape a complicated life in
-            London. When his estranged brother reconnects, the past won't stay
-            there for much longer.
-          </p>
-          <div class="island-hero-actions">
-            <p class="island-when">Coming early 2027</p>
-            <a class="island-button" href="#signup">Join my newsletter</a>
-          </div>
-        </div>
+    <article class="island-book" aria-labelledby="story-title">
+      <div class="island-book-feature">
         <img
           src="/one-more-island-cover-v2.6.jpg"
           alt="One More Island book cover"
           class="island-cover"
         />
+        <div class="island-book-copy">
+          <h1 id="story-title">Peter wanted Escape</h1>
+          <p class="island-book-deck">
+            Peter Watchett returned to Sandport to escape his life in London.
+            Living alone on his Dutch barge, Jezebel, he seems content to be
+            anonymous. However, when his estranged brother Zak comes back into
+            town, the past won't stay buried.
+          </p>
+          <blockquote class="island-book-quote">
+            She lifts her shoulder bag on to the table. Finds a mirror and
+            makeup, checks herself. A little tired under the eyes. She pulls
+            that face, the one she doesn’t like to see on herself and closes the
+            mirror quietly. Peter stops his movements and points at the bag.
+            ‘Listen. Sit down. Please. I’ve something to tell you.’
+          </blockquote>
+        </div>
       </div>
-    </section>
 
-    <section id="story" class="island-story" aria-labelledby="story-title">
-      <div class="island-story-heading">
-        <h2 id="story-title">The story</h2>
-        <h3>A place that already knows you</h3>
-      </div>
-      <div class="island-story-copy">
-        <p class="lead">
-          Peter Watchett is overlooked and undervalued and that’s just how he
-          likes it. He returned to Sandport to live alone on his Dutch barge
-          Jezebel, and yet those around him keep finding him more work to do.
-          When his brother Zak comes back into town, he must confront the past
-          and decide whether he keeps running or finally start to build a new
-          life.
+      <div class="island-book-story">
+        <p>
+          Overlooked and undervalued, Peter has made a quiet life on his boat in
+          Sandport. The return of his brother brings old wounds and family
+          secrets to the surface. Peter must decide whether to keep running from
+          the life he left in London, or finally build one of his own.
         </p>
-        <blockquote class="island-pull-quote">
-          She lifts her shoulder bag on to the table. Finds a mirror and makeup,
-          checks herself. A little tired under the eyes. She pulls that face,
-          the one she doesn’t like to see on herself and closes the mirror
-          quietly. Peter stops his movements and points at the bag. ‘Listen. Sit
-          down. Please. I’ve something to tell you.’
-        </blockquote>
+        <p>
+          Set in 2014 in a coastal town in south east England, <em
+            >One More Island</em
+          > is about family, identity, regret and the fragile hope of another chance.
+        </p>
       </div>
-    </section>
+    </article>
 
-    <section id="signup" class="island-signup" aria-labelledby="signup-title">
-      <h2 id="signup-title">Sign up to stay informed</h2>
-      <p>
-        Join my newsletter for writing updates, publication news and
-        opportunities to become an early ARC reader.
-      </p>
+    <section class="island-signup">
       <NewsletterSignup
-        title="Sign up for updates"
-        description="Get book news, writing updates, and launch information straight to your inbox."
+        title="Stay in touch"
+        description="Occasional notes on the book, publication news, and the chance to become an early reader."
       />
     </section>
   </main>
