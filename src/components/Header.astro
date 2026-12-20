@@ -2,8 +2,6 @@
 import { getRelativeLocaleUrl } from "astro:i18n";
 import { useTranslations } from "@/i18n";
 import config from "@/config";
-import IconMoon from "@/assets/icons/IconMoon.svg";
-import IconSunHigh from "@/assets/icons/IconSunHigh.svg";
 
 const { site } = config;
 const {
@@ -26,22 +24,9 @@ const t = useTranslations(locale);
 
 <header class="app-layout island-header">
   <div class="island-header-inner">
-    <div class="island-header-left">
-      <button
-        id="theme-btn"
-        type="button"
-        class="island-header-theme"
-        aria-label="Switch theme"
-        title="Switch theme"
-        aria-pressed="false"
-      >
-        <IconSunHigh class="island-header-icon island-header-icon-sun" />
-        <IconMoon class="island-header-icon island-header-icon-moon" />
-      </button>
-      <a href={getRelativeLocaleUrl(locale, "")} class="island-header-title"
-        >{headerTitle}</a
-      >
-    </div>
+    <a href={getRelativeLocaleUrl(locale, "")} class="island-header-title"
+      >{headerTitle}</a
+    >
     <nav class="island-header-nav" aria-label="Main navigation">
       {
         showHomeLinks && (

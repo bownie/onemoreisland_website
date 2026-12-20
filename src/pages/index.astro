@@ -21,17 +21,20 @@ const homePath = getRelativeLocaleUrl(locale, "");
     <section class="island-hero" aria-labelledby="hero-title">
       <img src="/contours.svg" alt="" class="island-contours" />
       <div class="island-hero-grid">
-        <div>
+        <div class="island-hero-copy">
           <p class="island-eyebrow">From the author of Human Software</p>
-          <h1 id="hero-title">It's never too late to <em>start again.</em></h1>
+          <h1 id="hero-title">One More Island</h1>
+          <p class="island-hook">
+            It's never too late to <em>start again.</em>
+          </p>
           <p class="island-subtitle">
             Peter Watchett returned to Sandport to escape a complicated life in
             London. When his estranged brother reconnects, the past won't stay
             there for much longer.
           </p>
           <div class="island-hero-actions">
-            <p class="island-when">Coming early 2027</p>
             <a class="island-button" href="#signup">Join my newsletter</a>
+            <p class="island-when">Coming early 2027</p>
           </div>
         </div>
         <img
@@ -66,15 +69,10 @@ const homePath = getRelativeLocaleUrl(locale, "");
       </div>
     </section>
 
-    <section id="signup" class="island-signup" aria-labelledby="signup-title">
-      <h2 id="signup-title">Sign up to stay informed</h2>
-      <p>
-        Join my newsletter for writing updates, publication news and
-        opportunities to become an early ARC reader.
-      </p>
+    <section id="signup" class="island-signup">
       <NewsletterSignup
-        title="Sign up for updates"
-        description="Get book news, writing updates, and launch information straight to your inbox."
+        title="Stay close to the story"
+        description="Occasional writing updates, publication news, and opportunities to become an early ARC reader."
       />
     </section>
   </main>
