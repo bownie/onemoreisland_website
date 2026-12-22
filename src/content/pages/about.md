@@ -15,4 +15,4 @@ One More Island is his second novel. His debut, Human Software, was published in
 
 <a href="https://humansoftwarebook.com" target="_blank"><img src="/hs-v3-book-slant-trans-snipped.png" class="mx-auto block w-1/3 max-w-xs rounded-lg shadow-lg"/></a>
 
-To learn more about Richard's writing, visit <a href="https://richardwbown.com" target="_blank">richardwbown.com</a>. To discover the companion novel, visit <a href="https://humansoftwarebook.com" target="_blank">Human Software</a>.
+To learn more about Richard's writing, visit <a href="https://richardwbownauthor.com/" target="_blank">richardwbownauthor.com</a>. For the story, news and an excerpt from this novel, visit <a href="https://richardwbownauthor.com/books/one-more-island/" target="_blank">the One More Island page</a>. To discover the companion novel, visit <a href="https://humansoftwarebook.com" target="_blank">Human Software</a>.
